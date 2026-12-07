@@ -1,1 +1,836 @@
-"testing github page" 
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marryam Shahzad — Platform Engineer (Backend + DevOps)</title>
+<meta name="description" content="Platform Engineer with 3+ years in Azure, Kubernetes, Rails, Redis and PostgreSQL. Migrated an entire platform from Heroku to Azure in one cutover. Cut a production Redis from 100% to ~25% load, reduced incident downtime 40%. Open to Platform / Senior DevOps / Backend+Infra roles.">
+<meta property="og:title" content="Marryam Shahzad — Platform Engineer (Backend + DevOps)">
+<meta property="og:description" content="I find why production breaks, then fix it permanently. Azure, Kubernetes, Rails, Redis, PostgreSQL.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f14'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%232dd4bf'%3EMS%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Marryam Shahzad","jobTitle":"Platform Engineer","email":"mailto:marryamshahzad75@gmail.com","url":"https://linkedin.com/in/marryam-shahzad/","sameAs":["https://linkedin.com/in/marryam-shahzad/","https://rubygems.org/gems/kafka_event_hub"],"alumniOf":"Government College University Faisalabad","knowsAbout":["Azure","Kubernetes","Ruby on Rails","Redis","PostgreSQL","DevOps","Platform Engineering"]}
+</script>
+<style>
+:root{
+  --bg:#0b0f14; --bg2:#10161d; --card:#131a22; --line:#22303d; --text:#e6edf3; --muted:#93a1b0;
+  --accent:#2dd4bf; --accent2:#f5b544; --bad:#f87171; --good:#34d399; --shadow:0 10px 30px rgba(0,0,0,.35);
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+}
+[data-theme="light"]{
+  --bg:#f7f8fa; --bg2:#eef1f5; --card:#ffffff; --line:#d9e0e8; --text:#0f1720; --muted:#566574;
+  --accent:#0f9d8a; --accent2:#b9770e; --bad:#dc2626; --good:#059669; --shadow:0 10px 30px rgba(15,23,32,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.02em;margin-bottom:8px}
+.eyebrow{font-family:var(--mono);font-size:.78rem;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;display:block}
+.lede{color:var(--muted);max-width:680px;margin-bottom:34px}
+code,.mono{font-family:var(--mono)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+.brand{font-family:var(--mono);font-weight:700;color:var(--text)}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:18px;font-size:.88rem;align-items:center}
+.links a{color:var(--muted)}
+.links a:hover{color:var(--text);text-decoration:none}
+.toggle{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:.85rem}
+@media(max-width:760px){.links a.hide-m{display:none}}
+
+/* hero */
+.hero{padding:84px 0 64px;border-top:none}
+.status{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.78rem;border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:99px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.08;letter-spacing:-.035em;margin:22px 0 16px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.sub{font-size:1.12rem;color:var(--muted);max-width:660px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--text);background:var(--card)}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:#04201c;border-color:var(--accent)}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font-family:var(--mono);font-size:1.9rem;color:var(--accent);letter-spacing:-.03em}
+.stat span{font-size:.86rem;color:var(--muted)}
+@media(max-width:820px){.proof{grid-template-columns:repeat(2,1fr)}}
+
+/* case studies */
+.case{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;margin-bottom:26px;box-shadow:var(--shadow)}
+.case header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:6px}
+.case h3{font-size:1.35rem;letter-spacing:-.01em}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);color:var(--muted);padding:2px 9px;border-radius:99px;background:var(--bg2)}
+.case .one{color:var(--muted);margin-bottom:22px}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 30px}
+.grid4 h4{font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent2);margin-bottom:6px}
+.grid4 p,.grid4 li{font-size:.95rem;color:var(--text)}
+.grid4 ul{padding-left:18px}
+.grid4 li{margin-bottom:4px}
+.result{margin-top:22px;padding:16px 18px;border-radius:12px;background:color-mix(in srgb,var(--good) 10%,transparent);border:1px solid color-mix(in srgb,var(--good) 35%,transparent)}
+.result b{color:var(--good);font-family:var(--mono);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:3px}
+@media(max-width:720px){.grid4{grid-template-columns:1fr}.case{padding:22px}}
+
+/* bar chart */
+.bars{margin:6px 0 24px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:110px 1fr 56px;gap:12px;align-items:center;font-size:.88rem}
+.bar .track{height:16px;background:var(--bg2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;border-radius:99px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.bar.before .fill{background:var(--bad)}
+.bar.after .fill{background:var(--good)}
+.bar .v{font-family:var(--mono);text-align:right;font-weight:700}
+.reveal.in .fill{width:var(--w)}
+.cap{font-size:.78rem;color:var(--muted);font-family:var(--mono)}
+
+/* flow */
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:6px 0 22px}
+.node{flex:1 1 128px;min-width:128px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:.84rem}
+.node b{display:block;font-family:var(--mono);font-size:.78rem;color:var(--accent);margin-bottom:3px}
+.node.gate{border-color:var(--accent2);background:color-mix(in srgb,var(--accent2) 9%,var(--bg2))}
+.node.gate b{color:var(--accent2)}
+.arrow{align-self:center;color:var(--muted);font-family:var(--mono)}
+@media(max-width:720px){.arrow{display:none}}
+
+/* mini projects */
+.mini{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.mini .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.mini h3{font-size:1.05rem;margin-bottom:4px}
+.mini .when{font-family:var(--mono);font-size:.74rem;color:var(--muted);margin-bottom:8px;display:block}
+.mini p{font-size:.93rem;color:var(--muted)}
+.mini p b{color:var(--text)}
+@media(max-width:720px){.mini{grid-template-columns:1fr}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skills .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.skills h3{font-family:var(--mono);font-size:.8rem;color:var(--accent);text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.82rem;border:1px solid var(--line);background:var(--bg2);padding:3px 10px;border-radius:8px}
+@media(max-width:860px){.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.skills{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:26px;display:grid;gap:30px}
+.tl .item{position:relative}
+.tl .item::before{content:"";position:absolute;left:-34px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl .when{font-family:var(--mono);font-size:.78rem;color:var(--accent2)}
+.tl h3{font-size:1.1rem;margin:2px 0}
+.tl .org{color:var(--muted);font-size:.92rem;margin-bottom:8px}
+.tl ul{padding-left:18px;font-size:.94rem}
+.tl li{margin-bottom:5px}
+
+/* principles */
+.princ{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.princ .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.princ h3{font-size:1.02rem;margin-bottom:6px}
+.princ p{font-size:.92rem;color:var(--muted)}
+@media(max-width:820px){.princ{grid-template-columns:1fr}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.two .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.two h3{font-size:1.02rem;margin-bottom:6px}
+.two p{color:var(--muted);font-size:.93rem}
+@media(max-width:720px){.two{grid-template-columns:1fr}}
+
+.contact{text-align:center}
+.contact h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.contact .cta{justify-content:center}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;text-align:center}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.bar .fill{transition:none}.dot{animation:none}html{scroll-behavior:auto}}
+@media print{nav,.toggle{display:none}.reveal{opacity:1;transform:none}.bar .fill{width:var(--w)}body{background:#fff;color:#000}}
+
+/* ===== v2 interactive layer ===== */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:50}
+.kbd{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--muted);background:var(--card);cursor:pointer}
+.hero-grid{display:grid;grid-template-columns:1.2fr .9fr;gap:34px;align-items:center}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr}}
+.term{background:#0a0e13;color:#d6e2ee;border:1px solid #22303d;border-radius:14px;box-shadow:var(--shadow);overflow:hidden;font-family:var(--mono);font-size:.82rem}
+.term .bar2{display:flex;gap:6px;padding:10px 12px;background:#10171f;border-bottom:1px solid #22303d;align-items:center}
+.term .bar2 i{width:10px;height:10px;border-radius:50%;background:#33414f}
+.term .bar2 span{margin-left:8px;color:#7d8b99;font-size:.72rem}
+.term pre{padding:14px 16px;min-height:244px;white-space:pre-wrap;line-height:1.65}
+.term .p{color:#2dd4bf}.term .o{color:#f5b544}
+.cur{display:inline-block;width:8px;height:1em;background:#2dd4bf;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.viewbar{margin-top:30px}
+.viewbar small{display:block;font-family:var(--mono);font-size:.74rem;color:var(--muted);margin-bottom:8px;text-transform:uppercase;letter-spacing:.07em}
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px;padding:5px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.seg button{border:none;background:none;color:var(--muted);font:inherit;font-size:.88rem;padding:8px 14px;border-radius:8px;cursor:pointer}
+.seg button:hover{color:var(--text)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#04201c;font-weight:700}
+.vb{display:none;margin-top:16px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:16px 18px;font-size:.93rem;max-width:760px}
+.vb ul{padding-left:18px;margin-top:6px}
+.vb li{margin-bottom:3px}
+body[data-view="recruiter"] .vb[data-v="recruiter"],body[data-view="tech"] .vb[data-v="tech"],body[data-view="manager"] .vb[data-v="manager"]{display:block}
+body[data-view="recruiter"] [data-hide~="recruiter"],body[data-view="manager"] [data-hide~="manager"],body[data-view="tech"] [data-hide~="tech"]{display:none}
+
+details.more{margin-top:6px}
+details.more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.82rem;color:var(--accent);border:1px solid var(--line);background:var(--bg2);padding:8px 14px;border-radius:10px;margin-bottom:18px;user-select:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"+";font-weight:700}
+details.more[open]>summary::before{content:"−"}
+details.more>summary:hover{border-color:var(--accent)}
+.case .result{margin-top:4px}
+details.more[open]+.result{margin-top:22px}
+
+/* simulators */
+.sim{border:1px dashed var(--line);border-radius:14px;padding:18px;margin:6px 0 20px;background:var(--bg2)}
+.simhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline;margin-bottom:12px}
+.simhead b{font-size:.95rem}
+.gauge{position:relative;height:30px;border-radius:99px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.gfill{height:100%;width:100%;background:var(--bad);transition:width .7s cubic-bezier(.2,.8,.2,1),background .4s}
+.gauge span{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-weight:700;font-size:.85rem;color:var(--text);background:var(--card);border:1px solid var(--line);padding:1px 9px;border-radius:99px}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0 10px}
+@media(max-width:620px){.steps{grid-template-columns:1fr}}
+.step{text-align:left;font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--card);color:var(--text);padding:11px 13px;border-radius:10px;cursor:pointer}
+.step small{display:block;color:var(--muted);font-size:.76rem;margin-top:2px}
+.step:hover{border-color:var(--accent)}
+.step[aria-pressed="true"]{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,var(--card))}
+.finding{min-height:48px;font-size:.92rem;color:var(--text);padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.mini-btn{font:inherit;font-size:.82rem;font-family:var(--mono);border:1px solid var(--line);background:var(--card);color:var(--text);padding:7px 12px;border-radius:8px;cursor:pointer}
+.mini-btn:hover{border-color:var(--accent)}
+.mini-btn.go{background:var(--accent);color:#04201c;border-color:var(--accent);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.node{transition:background .3s,border-color .3s,transform .3s}
+.node.active{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.node.done{border-color:var(--good)}
+.node.blocked{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--bg2))}
+.node.blocked b{color:var(--bad)}
+.log{margin-top:12px;font-family:var(--mono);font-size:.8rem;background:#0a0e13;color:#d6e2ee;border-radius:10px;padding:12px 14px;min-height:92px;line-height:1.7}
+.log .ok{color:#34d399}.log .no{color:#f87171}.log .w{color:#f5b544}
+
+/* system map */
+.map{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.layer{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;justify-content:center;margin:0 0 6px}
+.layerlabel{font-family:var(--mono);font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;text-align:center;margin:10px 0 6px}
+.mnode{font:inherit;cursor:pointer;flex:1 1 150px;max-width:240px;text-align:center;border:1px solid var(--line);background:var(--bg2);color:var(--text);border-radius:12px;padding:12px 10px;font-size:.86rem}
+.mnode b{display:block;font-family:var(--mono);font-size:.8rem;color:var(--accent)}
+.mnode span{display:block;font-size:.74rem;color:var(--muted);margin-top:2px}
+.mnode:hover{border-color:var(--accent)}
+.mnode[aria-pressed="true"]{border-color:var(--accent2);background:color-mix(in srgb,var(--accent2) 10%,var(--bg2));box-shadow:0 0 0 3px color-mix(in srgb,var(--accent2) 22%,transparent)}
+.flowdown{text-align:center;color:var(--muted);font-family:var(--mono);font-size:.8rem;line-height:1}
+.mpanel{margin-top:18px;border-top:1px dashed var(--line);padding-top:16px;min-height:96px}
+.mpanel h4{font-size:1.02rem;margin-bottom:4px}
+.mpanel ul{padding-left:18px;font-size:.93rem;margin:6px 0 10px}
+.mpanel li{margin-bottom:3px}
+.mpanel a{cursor:pointer;font-family:var(--mono);font-size:.82rem}
+
+/* skill filter */
+button.chip{font:inherit;font-size:.82rem;color:var(--text);cursor:pointer}
+button.chip:hover{border-color:var(--accent)}
+button.chip[aria-pressed="true"]{background:var(--accent);color:#04201c;border-color:var(--accent);font-weight:700}
+.skillout{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.93rem;min-height:58px}
+.skillout .pill{display:inline-block;margin:6px 8px 0 0;padding:5px 12px;border:1px solid var(--accent);border-radius:99px;font-size:.82rem;color:var(--accent);cursor:pointer;background:none;font-family:var(--sans)}
+.skillout .pill:hover{background:var(--accent);color:#04201c}
+.dim{opacity:.32;transition:opacity .3s}
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,60%{box-shadow:0 0 0 3px var(--accent2)}100%{box-shadow:var(--shadow)}}
+
+/* palette */
+.pal{position:fixed;inset:0;background:rgba(5,8,12,.62);display:none;align-items:flex-start;justify-content:center;padding-top:14vh;z-index:80}
+.pal.open{display:flex}
+.palbox{width:min(560px,92vw);background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.5);overflow:hidden}
+.palbox input{width:100%;padding:16px 18px;border:none;border-bottom:1px solid var(--line);background:transparent;color:var(--text);font:inherit;font-size:1rem;outline:none}
+.palbox ul{list-style:none;max-height:320px;overflow:auto}
+.palbox li{padding:11px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-size:.92rem}
+.palbox li small{color:var(--muted);font-family:var(--mono)}
+.palbox li[aria-selected="true"]{background:color-mix(in srgb,var(--accent) 16%,transparent)}
+.palhint{padding:9px 18px;font-size:.74rem;color:var(--muted);border-top:1px solid var(--line);font-family:var(--mono)}
+@media(prefers-reduced-motion:reduce){.gfill{transition:none}.cur{animation:none}.node{transition:none}.flash{animation:none}}
+.stat b span{font-size:inherit;color:inherit;font-family:inherit}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem)}
+.moves{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:4px 0 20px}
+.mv{border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:12px 14px;font-size:.9rem}
+.mv b{display:block;font-family:var(--mono);font-size:.76rem;color:var(--accent);margin-bottom:2px;text-transform:uppercase;letter-spacing:.06em}
+.mv span{color:var(--text)}
+.mv u{text-decoration:none;font-weight:700;color:var(--accent2)}
+.mv.wide{grid-column:1/-1}
+@media(max-width:620px){.moves{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="progress" id="prog"></div>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">marryam<span>.</span>shahzad</a>
+    <div class="links">
+      <a class="hide-m" href="#work">Case studies</a>
+      <a class="hide-m" href="#map">System map</a>
+      <a class="hide-m" href="#airs">AIRS</a>
+      <a class="hide-m" href="#skills">Skills</a>
+      <a class="hide-m" href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button class="kbd" id="palbtn" aria-label="Open command palette">Ctrl K</button>
+      <button class="toggle" id="theme" aria-label="Toggle light and dark theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="status"><i class="dot"></i> Open to Platform / Senior DevOps / Backend+Infra roles · UAE · Remote · Pakistan</span>
+        <h1>I find why production breaks,<br>then <em>fix it permanently.</em></h1>
+        <p class="sub">Platform Engineer (Backend + DevOps) with 3+ years running a high-traffic UAE grocery delivery platform on Azure, Kubernetes and Rails. I helped move that whole platform from Heroku to Azure. I debug at the root: Redis, PostgreSQL, AKS, CI/CD, and the gaps between them. Hands-on Kubernetes (AKS) in production.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:marryamshahzad75@gmail.com">✉ Email me</a>
+          <a class="btn" href="https://linkedin.com/in/marryam-shahzad/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="https://rubygems.org/gems/kafka_event_hub" target="_blank" rel="noopener">Open-source gem ↗</a>
+        </div>
+      </div>
+      <div class="term" aria-hidden="true">
+        <div class="bar2"><i></i><i></i><i></i><span>marryam@platform ~</span></div>
+        <pre id="termout"></pre>
+      </div>
+    </div>
+
+    <div class="viewbar">
+      <small>How would you like to read this page?</small>
+      <div class="seg" role="group" aria-label="Reading mode">
+        <button data-view="all" aria-pressed="true">Show everything</button>
+        <button data-view="recruiter" aria-pressed="false">👀 Recruiter · 30 sec</button>
+        <button data-view="tech" aria-pressed="false">🛠 Tech lead · deep dive</button>
+        <button data-view="manager" aria-pressed="false">👔 Hiring manager</button>
+      </div>
+      <div class="vb" data-v="recruiter"><b>The 30-second version</b>
+        <ul><li>Platform Engineer, 3+ years, Azure / Kubernetes / Rails / Redis / PostgreSQL.</li>
+        <li>Biggest proof: whole-platform Heroku → Azure migration in a single cutover, and production Redis load cut from 100% to ~25%.</li>
+        <li>Looking for: Platform, Senior DevOps or Backend+Infra roles in the UAE, remote or Pakistan.</li>
+        <li>Reach me: <a href="mailto:marryamshahzad75@gmail.com">marryamshahzad75@gmail.com</a></li></ul></div>
+      <div class="vb" data-v="tech"><b>Deep-dive mode</b><br>All investigations are expanded. Try the Redis simulator, the system map and the AIRS pipeline below.</div>
+      <div class="vb" data-v="manager"><b>What you get beyond the tech</b>
+        <ul><li>Ownership: helped lead the whole-platform Heroku → Azure migration (over a year, one cutover) and the Redis migration end to end.</li>
+        <li>Multiplier: designed a multi-phase onboarding program so others can run the platform.</li>
+        <li>Communication: runbooks, QA checklists and stakeholder updates for every change.</li></ul></div>
+    </div>
+
+    <div class="proof">
+      <div class="stat"><b><span data-prefix="100→" data-from="100" data-to="25" data-suffix="%">100→25%</span></b><span>production Redis load after clustering migration, same infra cost</span></div>
+      <div class="stat"><b><span data-prefix="−" data-from="0" data-to="40" data-suffix="%">−40%</span></b><span>incident downtime through triage and root-cause fixes</span></div>
+      <div class="stat"><b><span data-prefix="+" data-from="0" data-to="40" data-suffix="%">+40%</span></b><span>deployment frequency after modernising the delivery stack</span></div>
+      <div class="stat"><b>1 cutover</b><span>entire platform moved from Heroku to Azure: Redis, databases, Event Hubs, domains</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <span class="eyebrow">Selected work</span>
+    <h2>Production problems I owned end to end</h2>
+    <p class="lede">Each case follows the same shape: symptom, investigation, fix, result. Company-specific names and identifiers are left out on purpose.</p>
+
+    <!-- REDIS -->
+    <article class="case reveal" id="case-mig">
+      <header><h3>Whole-platform migration: Heroku → Azure in a single cutover</h3>
+        <div class="tags"><span class="tag">Azure</span><span class="tag">AKS</span><span class="tag">Helm</span><span class="tag">Event Hubs</span><span class="tag">Redis</span><span class="tag">PostgreSQL</span><span class="tag">DNS</span></div></header>
+      <p class="one">I helped move an entire production platform off Heroku and onto Azure. The program ran for over a year and ended in one successful cutover.</p>
+      <div class="moves" role="list">
+        <div class="mv" role="listitem"><b>Compute</b><span>Docker images on ACR, running on AKS and App Services</span></div>
+        <div class="mv" role="listitem"><b>Redis</b><span>moved to Azure managed Redis</span></div>
+        <div class="mv" role="listitem"><b>Databases</b><span>moved to Azure PostgreSQL Flexible Server</span></div>
+        <div class="mv" role="listitem"><b>Messaging</b><span>Kafka replaced by Azure Event Hubs</span></div>
+        <div class="mv" role="listitem"><b>Domains &amp; DNS</b><span>every domain moved and re-pointed</span></div>
+        <div class="mv" role="listitem"><b>Environments</b><span>from dev + production to dev, <u>staging</u> and production</span></div>
+        <div class="mv wide" role="listitem"><b>Deployments</b><span>Helm charts for every environment, so all three deploy the same way</span></div>
+      </div>
+      <details class="more"><summary>Read how it was run</summary>
+      <div class="grid4">
+        <div><h4>Scope</h4><p>Not one service but the whole platform: compute, Redis, databases, event streaming and domains, all of which depend on each other.</p></div>
+        <div><h4>Why a single cutover</h4><p>Because the pieces were tightly coupled, they had to land together. That meant every dependency was moved, tested and rehearsed before the switch.</p></div>
+        <div><h4>A new environment</h4><p>The platform previously had only dev and production. I helped add staging, so changes could be validated before reaching production.</p></div>
+        <div><h4>Helm charts</h4><p>Helm charts describe each environment, which keeps dev, staging and production consistent and repeatable.</p></div>
+        <div><h4>Hardening</h4><p>Firewalls, reverse proxies and IP whitelisting, with zero-downtime blue-green deployments on the new platform.</p></div>
+        <div><h4>Events</h4><p>Event streaming moved from Kafka to Azure Event Hubs, and I later published an open-source Ruby gem for Kafka messaging.</p></div>
+      </div>
+      </details>
+      <div class="result"><b>Result</b>The entire platform now runs on Azure after a successful single cutover, with three environments (dev, staging, production) deployed consistently through Helm charts.</div>
+    </article>
+
+    <article class="case reveal" id="case-redis">
+      <header><h3>Redis at 100% load → clustered migration with zero disruption</h3>
+        <div class="tags"><span class="tag">Redis</span><span class="tag">Azure</span><span class="tag">Sidekiq</span><span class="tag">Resque</span><span class="tag">New Relic</span></div></header>
+      <p class="one">One shared production Redis served six Rails applications and sat pinned at 100% load for weeks.</p>
+      <div class="sim" id="redisSim">
+        <div class="simhead"><b>Interactive: investigate it and bring the load down</b><span class="cap">illustrative split · the real outcome was 100% → ~25%</span></div>
+        <div class="gauge" aria-live="polite"><div class="gfill" id="rg"></div><span id="rv">100%</span></div>
+        <div class="steps">
+          <button class="step" data-d="10" data-msg="Slowlog showed one bulk SADD pushing ~24.7K records in a single command, blocking the engine. Fix: stop issuing it as one giant command." aria-pressed="false">🔍 Check SLOWLOG<small>what is the slowest command?</small></button>
+          <button class="step" data-d="15" data-msg="INFO commandstats showed a Resque polling storm: hundreds of millions of LPOP and SMEMBERS calls. Fix: cut the polling pressure." aria-pressed="false">📡 Read commandstats<small>who is calling Redis the most?</small></button>
+          <button class="step" data-d="10" data-msg="A 36% cache-miss rate and 94.5% of keys had no TTL. Fix: add expiries and improve the hit rate." aria-pressed="false">🧹 Audit keys and TTLs<small>what never expires?</small></button>
+          <button class="step" data-d="40" data-msg="Vendor docs: multi-threaded command processing only happens with clustering enabled. Fix: migrate to an Enterprise clustered instance and patch CROSSSLOT errors in Resque and Sidekiq." aria-pressed="false">🧵 Read the vendor docs<small>why is it single-threaded?</small></button>
+        </div>
+        <p class="finding" id="rmsg">Click a clue to see what I found and how it moved the load.</p>
+        <div class="row"><button class="mini-btn" id="rreset">↺ Reset</button></div>
+      </div>
+      <details class="more"><summary>Read the full investigation</summary>
+      <div class="grid4">
+        <div><h4>Problem</h4><p>Six applications depended on a single Redis at sustained 100% load. Scaling the instance up was only a stopgap.</p></div>
+        <div><h4>Investigation</h4>
+          <ul>
+            <li>SLOWLOG, <code>INFO commandstats</code> and New Relic NRQL pinpointed the load.</li>
+            <li>One bulk <code>SADD</code> pushing ~24.7K records in a single command.</li>
+            <li>A Resque polling storm (hundreds of millions of LPOP/SMEMBERS calls).</li>
+            <li>36% cache-miss rate and 94.5% of keys with no TTL.</li>
+            <li>Read the vendor docs: a non-clustered instance processes commands single-threaded, whatever the vCPU count.</li>
+          </ul></div>
+        <div><h4>Fix</h4>
+          <ul>
+            <li>Migrated to an Enterprise clustered instance.</li>
+            <li>Patched CROSSSLOT errors in resque-scheduler and Sidekiq with hash-tagged keys, verified against the exact gem source.</li>
+            <li>Live replication between instances, a timed runbook, and a rollback plan.</li>
+            <li>Resolved a private-endpoint DNS issue with a DNS zone group.</li>
+          </ul></div>
+        <div><h4>Also delivered</h4><p>QA validation checklists, stakeholder updates for different audiences, and a before/after comparison of the old and new instances.</p></div>
+      </div>
+      </details>
+      <div class="result"><b>Result</b>Sustained load down from 100% to about 25%, migrated with zero production disruption, with no increase in infrastructure cost.</div>
+    </article>
+
+    <!-- PGBOUNCER -->
+    <article class="case reveal" id="case-pg">
+      <header><h3>Orphaned PostgreSQL advisory locks blocking deployments</h3>
+        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">PgBouncer</span><span class="tag">Rails</span><span class="tag">Kubernetes</span></div></header>
+      <p class="one">Production deployments kept failing with <code>ConcurrentMigrationError</code> for no obvious reason.</p>
+      <details class="more"><summary>Read the full investigation</summary>
+      <div class="grid4">
+        <div><h4>Root cause</h4><p>A migration pod crashed while holding a session-level advisory lock. PgBouncer in transaction-pooling mode kept the server connection alive, so the lock was orphaned and every later migration was blocked.</p></div>
+        <div><h4>Immediate fix</h4><p>Identified the idle orphaned sessions and cleared them with <code>pg_terminate_backend()</code> to unblock the release.</p></div>
+        <div><h4>Permanent fix (proposed)</h4><p>Disable advisory locks for migrations (<code>advisory_locks: false</code>) or run migrations on a direct connection that bypasses PgBouncer.</p></div>
+        <div><h4>Related</h4><p>Resolved a table-ownership problem on a separate database using <code>GRANT</code> and <code>SET ROLE</code>.</p></div>
+      </div>
+      </details>
+      <div class="result"><b>Result</b>Deployments unblocked, the root cause identified, and permanent fixes recommended so the incident stops recurring.</div>
+    </article>
+
+    <!-- SECURITY -->
+    <article class="case reveal" id="case-k8s">
+      <header><h3>Hardening production Kubernetes access</h3>
+        <div class="tags"><span class="tag">AKS</span><span class="tag">Azure AD / RBAC</span><span class="tag">Least privilege</span></div></header>
+      <p class="one">Production Rails console sessions had unrestricted access to environment variables.</p>
+      <details class="more"><summary>Read the full investigation</summary>
+      <div class="grid4">
+        <div><h4>Approach</h4><p>Treated it as an access-path problem, not a policy reminder: restrict the values at every path, including subprocesses.</p></div>
+        <div><h4>Fix</h4>
+          <ul>
+            <li>Allowlist-based <code>ENV</code> restriction inside the console block, covering all access paths.</li>
+            <li>Custom least-privilege Azure AD role scoped to <code>pods/exec</code>.</li>
+          </ul></div>
+      </div>
+      </details>
+      <div class="result"><b>Result</b>Production consoles stay usable for debugging while environment access is restricted to an explicit allowlist.</div>
+    </article>
+
+    <div class="mini reveal" data-hide="recruiter manager">
+      <div class="card" id="case-cosmos"><span class="when">CASE · DATABASE</span><h3>Cosmos DB RU saturation</h3><p>Traced a production throughput spike to a <b>missing cleanup job for stale records</b>, which wasted request units on delete and sync operations.</p></div>
+      <div class="card" id="case-alerts"><span class="when">CASE · OBSERVABILITY</span><h3>Alert audit and cost control</h3><p>Audit of Azure Monitor found <b>92% of alerts had no action group attached</b>. Also analysed New Relic usage across dev, staging and production to design environment-specific log configs and cut spend.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <span class="eyebrow">Interactive</span>
+    <h2>The platform I ran, and what I fixed in each layer</h2>
+    <p class="lede">Click any component to see my work there. Generic names only, no internal identifiers.</p>
+    <div class="map reveal">
+      <div class="layerlabel">Delivery</div>
+      <div class="layer"><button class="mnode" data-k="cicd" aria-pressed="false"><b>CI/CD</b><span>GitHub Actions · Azure DevOps</span></button><button class="mnode" data-k="envs" aria-pressed="false"><b>Environments</b><span>dev · staging · production</span></button><button class="mnode" data-k="dns" aria-pressed="false"><b>DNS · Domains</b><span>every domain moved</span></button></div>
+      <div class="flowdown">↓ deploys to ↓</div>
+      <div class="layerlabel">Runtime</div>
+      <div class="layer">
+        <button class="mnode" data-k="aks" aria-pressed="false"><b>AKS</b><span>Kubernetes · Helm · RBAC</span></button>
+        <button class="mnode" data-k="apps" aria-pressed="false"><b>Rails apps</b><span>6 apps · Sidekiq · Resque</span></button>
+        <button class="mnode" data-k="kv" aria-pressed="false"><b>Key Vault</b><span>secrets management</span></button>
+      </div>
+      <div class="flowdown">↓ read / write ↓</div>
+      <div class="layerlabel">Data</div>
+      <div class="layer">
+        <button class="mnode" data-k="pgb" aria-pressed="false"><b>PgBouncer</b><span>connection pooling</span></button>
+        <button class="mnode" data-k="pg" aria-pressed="false"><b>PostgreSQL</b><span>Flexible Server</span></button>
+        <button class="mnode" data-k="redis" aria-pressed="false"><b>Redis</b><span>cache and queues</span></button>
+        <button class="mnode" data-k="eh" aria-pressed="false"><b>Event Hubs</b><span>event streaming</span></button>
+        <button class="mnode" data-k="cosmos" aria-pressed="false"><b>Cosmos DB</b><span>product listings</span></button>
+      </div>
+      <div class="flowdown">↑ watched by ↑</div>
+      <div class="layerlabel">Observability</div>
+      <div class="layer"><button class="mnode" data-k="obs" aria-pressed="false"><b>New Relic · Azure Monitor</b><span>metrics · logs · alerts</span></button></div>
+      <div class="mpanel" id="mpanel" aria-live="polite"><h4>Pick a component</h4><p style="color:var(--muted);font-size:.93rem">Each one opens what I owned there and links to the case study.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="airs">
+  <div class="wrap">
+    <span class="eyebrow">Concept &amp; architecture</span>
+    <h2>AIRS: Autonomous Incident Response System</h2>
+    <p class="lede">A design for a multi-agent AI pipeline that detects errors, diagnoses root cause and opens a fix pull request for small, qualifying incidents. A human still reviews every change. Presented as a documented design with an 8-week implementation plan, not a shipped system.</p>
+    <div class="case reveal" id="proj-airs">
+      <div class="flow">
+        <div class="node" id="a1"><b>1 · DETECT</b>New Relic alert on a new error pattern</div><span class="arrow">→</span>
+        <div class="node" id="a2"><b>2 · QUEUE</b>Azure Service Bus decouples ingest from processing</div><span class="arrow">→</span>
+        <div class="node" id="a3"><b>3 · DIAGNOSE</b>Azure Function + Claude API read logs, traces and the repo via GitHub</div><span class="arrow">→</span>
+        <div class="node gate" id="a4"><b>4 · SAFETY GATE</b>Action allowlist: only small, qualifying, low-risk changes pass</div><span class="arrow">→</span>
+        <div class="node" id="a5"><b id="a5t">5 · PROPOSE</b><span id="a5s">Fix generated and a PR opened for human review</span></div>
+      </div>
+      <div class="sim" id="airsSim">
+        <div class="simhead"><b>Interactive: run an incident through the pipeline</b><span class="cap">illustrative scenarios</span></div>
+        <div class="row" style="margin-top:0">
+          <button class="mini-btn go" data-s="small">▶ Small bug: nil error in an order summary</button>
+          <button class="mini-btn go" data-s="risky">▶ Risky: schema change on a large table</button>
+        </div>
+        <div class="log" id="alog" aria-live="polite">Pick a scenario to watch the safety gate decide.</div>
+      </div>
+      <div class="grid4">
+        <div><h4>Why it is built this way</h4><p>Autonomy is bounded. The allowlist decides what an agent may touch, secrets live in Key Vault, and anything outside the gate escalates to a person instead of guessing.</p></div>
+        <div><h4>Stack</h4><div class="chips"><span class="chip">New Relic</span><span class="chip">GitHub</span><span class="chip">Claude API</span><span class="chip">Azure Functions</span><span class="chip">Service Bus</span><span class="chip">Key Vault</span></div></div>
+        <div><h4>What the document covers</h4><p>Architecture, safety-gate allowlist, 8-week implementation plan, cost estimates and future scope.</p></div>
+        <div><h4>Why it matters</h4><p>It targets the repetitive first-response work that costs on-call engineers a lot of time, without removing human judgement.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <span class="eyebrow">Delivery</span>
+    <h2>Larger platform projects</h2>
+    <p class="lede">More delivery work behind the numbers at the top of this page.</p>
+    <div class="mini reveal">
+      <div class="card" id="proj-onboard"><span class="when">KNOWLEDGE TRANSFER</span><h3>Platform onboarding program</h3><p>Designed a 7-phase program covering AKS, Helm charts, databases, caches and queues, and monitoring. The docs describe how production really runs, so the team can operate it without me.</p></div>
+      <div class="card" id="proj-rails"><span class="when">11/2024 – 02/2025</span><h3>Ruby 2→3 and Rails 5→7 upgrade</h3><p>Modernised a mission-critical, high-traffic e-commerce platform. Refactored legacy code for a <b>20% efficiency gain</b> and fixed post-migration regressions without disruption.</p></div>
+      <div class="card"><span class="when">PLATFORM SUPPORT</span><h3>Production support for the platform</h3><p>Re-provisioned data access after a materialised-view deletion, cleared a deployment-blocking database lock, and supported queue and autoscaling investigations.</p></div>
+      <div class="card" id="proj-gem"><span class="when">OPEN SOURCE</span><h3><a href="https://rubygems.org/gems/kafka_event_hub" target="_blank" rel="noopener">kafka_event_hub</a></h3><p>A published Ruby gem for producing and consuming Kafka messages in Rails apps.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <span class="eyebrow">Toolbox</span>
+    <h2>Skills, grouped by what they do</h2>
+    <p class="lede">Platform work crosses layers, so I list tools by the problem they solve. Click a skill to see where I used it.</p>
+    <div class="skills reveal">
+      <div class="card"><h3>Cloud &amp; Platform</h3><div class="chips"><button class="chip" data-k="azure" aria-pressed="false">Azure</button><button class="chip" data-k="aks" aria-pressed="false">AKS</button><button class="chip" data-k="kubernetes" aria-pressed="false">Kubernetes</button><button class="chip" data-k="helm" aria-pressed="false">Helm</button><button class="chip" data-k="docker" aria-pressed="false">Docker</button><button class="chip" data-k="keda" aria-pressed="false">KEDA</button><button class="chip" data-k="appservices" aria-pressed="false">App Services</button><button class="chip" data-k="acr" aria-pressed="false">ACR</button><button class="chip" data-k="dns" aria-pressed="false">DNS &amp; domains</button><button class="chip" data-k="functions" aria-pressed="false">Azure Functions</button></div></div>
+      <div class="card"><h3>Data &amp; Messaging</h3><div class="chips"><button class="chip" data-k="postgresql" aria-pressed="false">PostgreSQL</button><button class="chip" data-k="pgbouncer" aria-pressed="false">PgBouncer</button><button class="chip" data-k="redis" aria-pressed="false">Redis</button><button class="chip" data-k="cosmos" aria-pressed="false">Cosmos DB</button><button class="chip" data-k="mongodb" aria-pressed="false">MongoDB</button><button class="chip" data-k="elasticsearch" aria-pressed="false">Elasticsearch</button><button class="chip" data-k="algolia" aria-pressed="false">Algolia</button><button class="chip" data-k="kafka" aria-pressed="false">Kafka</button><button class="chip" data-k="eventhubs" aria-pressed="false">Event Hubs</button><button class="chip" data-k="servicebus" aria-pressed="false">Service Bus</button></div></div>
+      <div class="card"><h3>Backend</h3><div class="chips"><button class="chip" data-k="ruby" aria-pressed="false">Ruby</button><button class="chip" data-k="rails" aria-pressed="false">Ruby on Rails</button><button class="chip" data-k="rest" aria-pressed="false">REST</button><button class="chip" data-k="graphql" aria-pressed="false">GraphQL</button><button class="chip" data-k="cqrs" aria-pressed="false">CQRS</button><button class="chip" data-k="sidekiq" aria-pressed="false">Sidekiq</button><button class="chip" data-k="resque" aria-pressed="false">Resque</button><button class="chip" data-k="microservices" aria-pressed="false">Microservices</button></div></div>
+      <div class="card"><h3>CI/CD &amp; Delivery</h3><div class="chips"><button class="chip" data-k="ghactions" aria-pressed="false">GitHub Actions</button><button class="chip" data-k="azdevops" aria-pressed="false">Azure DevOps</button><button class="chip" data-k="bluegreen" aria-pressed="false">Blue-green</button><button class="chip" data-k="bluegreen" aria-pressed="false">Zero-downtime deploys</button></div></div>
+      <div class="card"><h3>Observability</h3><div class="chips"><button class="chip" data-k="newrelic" aria-pressed="false">New Relic (NRQL)</button><button class="chip" data-k="azmonitor" aria-pressed="false">Azure Monitor</button><button class="chip" data-k="azmonitor" aria-pressed="false">Alerting</button><button class="chip" data-k="airs" aria-pressed="false">Incident response</button></div></div>
+      <div class="card"><h3>Security &amp; AI</h3><div class="chips"><button class="chip" data-k="rbac" aria-pressed="false">Azure AD / RBAC</button><button class="chip" data-k="keyvault" aria-pressed="false">Key Vault</button><button class="chip" data-k="rbac" aria-pressed="false">Least privilege</button><button class="chip" data-k="claude" aria-pressed="false">Claude API</button><button class="chip" data-k="claude" aria-pressed="false">MCP</button><button class="chip" data-k="claude" aria-pressed="false">Multi-agent design</button></div></div>
+    </div>
+  </div>
+    <div class="skillout" id="skillout">Select a skill above to see the projects that used it.</div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <span class="eyebrow">Experience</span>
+    <h2>From backend intern to platform owner</h2>
+    <p class="lede">UAE grocery delivery platform · Remote from Pakistan</p>
+    <div class="tl reveal">
+      <div class="item">
+        <span class="when">01/2025 – 11/2026</span>
+        <h3>Software Engineer, Platform</h3><div class="org">UAE grocery delivery platform</div>
+        <ul>
+          <li>Improved deployment frequency by 40% by modernising infrastructure with Docker, Kubernetes and Azure DevOps.</li>
+          <li>Helped lead the whole-platform migration from Heroku to Azure over more than a year: Redis, databases, Kafka to Event Hubs, domains and a new staging environment, deployed with Helm charts, in a single successful cutover.</li>
+          <li>Led the Redis clustering migration; hardened AKS access with least-privilege RBAC.</li>
+          <li>Owned PostgreSQL/PgBouncer reliability, observability and alert hygiene.</li>
+          <li>Designed and ran a multi-phase onboarding program for platform engineers, with reusable documentation based on how the production system really runs.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <span class="when">02/2024 – 12/2024</span>
+        <h3>Software Engineer, Support</h3><div class="org">UAE grocery delivery platform</div>
+        <ul>
+          <li>Reduced incident downtime by 40% by triaging production issues and driving root-cause resolution across teams.</li>
+          <li>Raised system reliability by 15% through live-system optimisations and deep knowledge of real-time data flows.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <span class="when">08/2023 – 01/2024</span>
+        <h3>Backend Engineering Intern</h3><div class="org">UAE grocery delivery platform</div>
+        <ul>
+          <li>Shipped backend features in a modular monolith: REST APIs, background jobs, caching and CQRS across Redis, MongoDB, PostgreSQL, Elasticsearch and Algolia.</li>
+          <li>Built early hands-on depth in containers, CI/CD, microservices and Kafka event streaming.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" data-hide="recruiter">
+  <div class="wrap">
+    <span class="eyebrow">How I work</span>
+    <h2>Habits that show up in every project</h2>
+    <div class="princ reveal" style="margin-top:22px">
+      <div class="card"><h3>Evidence before conclusions</h3><p>I back claims with metrics and source code. When a finding turned out wrong, I retracted it and corrected the record.</p></div>
+      <div class="card"><h3>Fix the class of problem</h3><p>A restart is a patch. I look for the architectural cause so the incident cannot repeat.</p></div>
+      <div class="card"><h3>Leave it runnable by others</h3><p>Runbooks, QA checklists and onboarding docs so the team can operate what I build, long after I am gone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="edu">
+  <div class="wrap">
+    <span class="eyebrow">Education &amp; credentials</span>
+    <h2>Foundations</h2>
+    <div class="two reveal" style="margin-top:22px">
+      <div class="card"><h3>BS Software Engineering</h3><p>Government College University Faisalabad · 2019 – 2023<br>GPA 3.76 / 4.00 · Bronze Medalist</p></div>
+      <div class="card"><h3>Certifications &amp; recognition</h3><p>CKA with Practice Tests course (Mumshad Mannambeth) · Gen AI hackathon winner · Published open-source Ruby gem</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Let's talk</span>
+    <h2>Hiring for a Platform or Backend + Infra role?</h2>
+    <p class="lede" style="margin:10px auto 26px">I am available now and open to UAE, remote and Pakistan-based roles. The quickest way to reach me is email or LinkedIn.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:marryamshahzad75@gmail.com">✉ marryamshahzad75@gmail.com</a>
+      <a class="btn" href="https://linkedin.com/in/marryam-shahzad/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Marryam Shahzad · Faisalabad, Pakistan · Remote</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  try{var s=localStorage.getItem('theme'); if(s){root.setAttribute('data-theme',s);} else if(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches){root.setAttribute('data-theme','light');}}catch(e){}
+  btn.addEventListener('click',function(){
+    var n=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',n);
+    try{localStorage.setItem('theme',n);}catch(e){}
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')});}
+})();
+</script>
+
+<script>
+(function(){
+  var $=function(q,r){return (r||document).querySelector(q)}, $$=function(q,r){return Array.prototype.slice.call((r||document).querySelectorAll(q))};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isMac=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent);
+  $('#palbtn').textContent=isMac?'⌘ K':'Ctrl K';
+  var mailHref=($('a.btn.primary[href^="mailto:"]')||{}).href||'';
+  var inHref=($('a[href*="linkedin.com"]')||{}).href||'';
+
+  /* scroll progress */
+  var prog=$('#prog');
+  function onScroll(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;prog.style.width=(m>0?(h.scrollTop/m*100):0)+'%';}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* terminal typing */
+  var lines=[
+    ['$ ','whoami'],['','marryam-shahzad · platform-engineer','o'],
+    ['$ ','echo $IMPACT'],['','redis_load: 100% -> ~25%\nincident_downtime: -40%\ndeploy_frequency: +40%\nmigration: heroku -> azure (1 cutover)','o'],
+    ['$ ','./availability --check'],['','open_to_work: true\nregions: UAE | remote | PK','o']
+  ];
+  var out=$('#termout');
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function renderStatic(){out.innerHTML=lines.map(function(l){return l[0]?'<span class="p">'+esc(l[0])+'</span>'+esc(l[1])+'\n':'<span class="o">'+esc(l[1])+'</span>\n'}).join('')+'<span class="p">$ </span><span class="cur"></span>';}
+  function typeTerm(){
+    var html='',i=0;
+    (function next(){
+      if(i>=lines.length){out.innerHTML=html+'<span class="p">$ </span><span class="cur"></span>';return;}
+      var l=lines[i],j=0,txt=l[1];
+      if(l[0]){
+        (function ch(){out.innerHTML=html+'<span class="p">'+esc(l[0])+'</span>'+esc(txt.slice(0,j))+'<span class="cur"></span>';
+          if(j++<txt.length){setTimeout(ch,38)}else{html+='<span class="p">'+esc(l[0])+'</span>'+esc(txt)+'\n';i++;setTimeout(next,260)}})();
+      }else{html+='<span class="o">'+esc(txt)+'</span>\n';i++;out.innerHTML=html+'<span class="cur"></span>';setTimeout(next,420);}
+    })();
+  }
+  if(reduce)renderStatic();else typeTerm();
+
+  /* counters */
+  function runCounter(el){
+    var from=+el.dataset.from,to=+el.dataset.to,pre=el.dataset.prefix||'',suf=el.dataset.suffix||'';
+    if(reduce){el.textContent=pre+to+suf;return;}
+    var t0=null,dur=1300;
+    function f(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3);el.textContent=pre+Math.round(from+(to-from)*e)+suf;if(p<1)requestAnimationFrame(f);}
+    requestAnimationFrame(f);
+  }
+  if('IntersectionObserver' in window){
+    var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){runCounter(e.target);cio.unobserve(e.target);}})},{threshold:.6});
+    $$('[data-to]').forEach(function(el){cio.observe(el)});
+  }
+
+  /* view switcher */
+  var viewBtns=$$('.seg button');
+  function setView(v){
+    document.body.setAttribute('data-view',v);
+    viewBtns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.view===v))});
+    var open=(v==='tech');
+    $$('details.more').forEach(function(d){d.open=open});
+  }
+  viewBtns.forEach(function(b){b.addEventListener('click',function(){setView(b.dataset.view)})});
+  document.body.setAttribute('data-view','all');
+
+  /* jump helper */
+  function jump(id){
+    var el=document.getElementById(id);if(!el)return;
+    if(el.getClientRects().length===0){setView('all');}
+    var d=el.querySelector('details.more');if(d)d.open=true;
+    el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');
+  }
+
+  /* Redis simulator */
+  var rg=$('#rg'),rv=$('#rv'),rmsg=$('#rmsg'),steps=$$('#redisSim .step');
+  function updRedis(){
+    var load=100;steps.forEach(function(b){if(b.getAttribute('aria-pressed')==='true')load-=+b.dataset.d});
+    rg.style.width=load+'%';rv.textContent=(load<=25?'~':'')+load+'%';
+    rg.style.background=load>70?'var(--bad)':(load>40?'var(--accent2)':'var(--good)');
+    return load;
+  }
+  steps.forEach(function(b){b.addEventListener('click',function(){
+    var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));
+    var load=updRedis();
+    rmsg.textContent=on?b.dataset.msg:'Undone. Click again to re-apply.';
+    if(on&&load<=25)rmsg.textContent=b.dataset.msg+'  ✔ Together this took sustained load to about 25%, migrated with zero disruption and no extra infrastructure cost.';
+  })});
+  $('#rreset').addEventListener('click',function(){steps.forEach(function(b){b.setAttribute('aria-pressed','false')});updRedis();rmsg.textContent='Click a clue to see what I found and how it moved the load.';});
+
+  /* AIRS simulator */
+  var alog=$('#alog'),timers=[];
+  var ids=['a1','a2','a3','a4','a5'];
+  function resetNodes(){ids.forEach(function(i){var n=document.getElementById(i);n.classList.remove('active','done','blocked')});$('#a5t').textContent='5 · PROPOSE';$('#a5s').textContent='Fix generated and a PR opened for human review';}
+  var scen={
+    small:{steps:[
+      ['a1','<span class="w">[detect]</span> New Relic: NoMethodError spiking in order summary'],
+      ['a2','<span class="w">[queue]</span> Event placed on Service Bus, picked up by the function'],
+      ['a3','<span class="w">[diagnose]</span> Claude reads trace + repo: nil value, one-line guard missing'],
+      ['a4','<span class="ok">[gate]</span> Small, localized, tests available, inside allowlist → PASS'],
+      ['a5','<span class="ok">[propose]</span> Draft PR opened for human review. Nothing merged automatically.']
+    ],end:null},
+    risky:{steps:[
+      ['a1','<span class="w">[detect]</span> New Relic: timeouts on a large production table'],
+      ['a2','<span class="w">[queue]</span> Event placed on Service Bus, picked up by the function'],
+      ['a3','<span class="w">[diagnose]</span> Claude finds the cause: a migration adds a NOT NULL column'],
+      ['a4','<span class="no">[gate]</span> Schema change on a production table is outside the allowlist → BLOCKED'],
+      ['a5','<span class="no">[escalate]</span> Diagnosis attached and handed to the on-call engineer. No automated change.']
+    ],end:'blocked'}
+  };
+  function runAirs(k){
+    timers.forEach(clearTimeout);timers=[];resetNodes();alog.innerHTML='';alog.style.whiteSpace='pre-wrap';
+    var sc=scen[k],gap=reduce?0:850;
+    sc.steps.forEach(function(st,i){
+      timers.push(setTimeout(function(){
+        ids.forEach(function(id){document.getElementById(id).classList.remove('active')});
+        var n=document.getElementById(st[0]);
+        if(sc.end==='blocked'&&st[0]==='a4'){n.classList.add('blocked')}
+        else if(sc.end==='blocked'&&st[0]==='a5'){n.classList.add('active');$('#a5t').textContent='5 · ESCALATE';$('#a5s').textContent='Handed to on-call with the diagnosis attached'}
+        else{n.classList.add('active')}
+        if(i>0){var pv=document.getElementById(sc.steps[i-1][0]);if(!pv.classList.contains('blocked'))pv.classList.add('done')}
+        alog.innerHTML+=st[1]+'\n';
+        if(i===sc.steps.length-1&&!n.classList.contains('blocked'))n.classList.add('done');
+      },i*gap));
+    });
+  }
+  $$('#airsSim [data-s]').forEach(function(b){b.addEventListener('click',function(){runAirs(b.dataset.s)})});
+
+  /* System map */
+  var MAP={
+    cicd:{t:'CI/CD · GitHub Actions and Azure DevOps',l:['Improved deployment frequency by 40% by modernising the delivery stack.','Zero-downtime blue-green deployments on the Azure platform.','Part of the Heroku → Azure migration.'],go:'case-mig',gt:'Heroku → Azure migration'},
+    envs:{t:'Environments · Helm charts',l:['The platform had only dev and production. I helped add staging.','All environments are deployed from Helm charts, so they behave the same.'],go:'case-mig',gt:'Heroku → Azure migration'},
+    dns:{t:'DNS and domains',l:['Every domain moved to Azure as part of the single cutover.','Resolved a private-endpoint DNS issue with a DNS zone group during the Redis migration.'],go:'case-mig',gt:'Heroku → Azure migration'},
+    eh:{t:'Event Hubs · event streaming',l:['Moved event streaming from Kafka to Azure Event Hubs.','Published an open-source Ruby gem for Kafka messaging (kafka_event_hub).'],go:'case-mig',gt:'Heroku → Azure migration'},
+    aks:{t:'AKS · Kubernetes, Helm and RBAC',l:['Helped lead the whole-platform move onto AKS, App Services and ACR.','Designed a least-privilege Azure AD role scoped to pods/exec.','Restricted environment-variable access in production consoles.','Documented node pools, namespaces and Helm charts for the team.'],go:'case-k8s',gt:'Kubernetes hardening case'},
+    apps:{t:'Rails apps · Sidekiq and Resque workers',l:['Upgraded Ruby 2→3 and Rails 5→7 on a high-traffic platform (+20% efficiency).','Patched CROSSSLOT errors in resque-scheduler and Sidekiq for cluster mode.'],go:'proj-rails',gt:'Ruby and Rails upgrade'},
+    kv:{t:'Key Vault · secrets management',l:['Researched moving ConfigMap secrets to Key Vault with the CSI driver.','Prepared Helm configuration and documented the approach in the onboarding program.']},
+    pgb:{t:'PgBouncer · connection pooling',l:['Found that transaction pooling orphaned advisory locks from crashed migration pods.','Cleared them to unblock releases and recommended permanent fixes.'],go:'case-pg',gt:'PostgreSQL advisory-lock case'},
+    pg:{t:'PostgreSQL · Flexible Server',l:['Resolved deployment-blocking advisory locks.','Fixed a table-ownership problem with GRANT and SET ROLE.','Documented multi-database access (FDW) for the team.'],go:'case-pg',gt:'PostgreSQL advisory-lock case'},
+    redis:{t:'Redis · cache and queues',l:['Diagnosed 100% sustained load on a Redis shared by six apps.','Migrated to an Enterprise clustered instance with zero disruption.','Load fell from 100% to about 25% at the same infrastructure cost.'],go:'case-redis',gt:'Redis migration case'},
+    cosmos:{t:'Cosmos DB · product listings',l:['Traced RU saturation to a missing cleanup job for stale records.','The stale records were wasting RUs on delete and sync operations.'],go:'case-cosmos',gt:'Cosmos DB diagnosis'},
+    obs:{t:'Observability · New Relic and Azure Monitor',l:['Audited Azure Monitor: 92% of alerts had no action group attached.','Used NRQL to find the root causes in the Redis investigation.','Analysed New Relic usage to design environment-specific log configs and cut spend.'],go:'case-alerts',gt:'Alert audit and cost control'}
+  };
+  var mp=$('#mpanel'),mnodes=$$('.mnode');
+  mnodes.forEach(function(n){n.addEventListener('click',function(){
+    mnodes.forEach(function(x){x.setAttribute('aria-pressed','false')});n.setAttribute('aria-pressed','true');
+    var m=MAP[n.dataset.k];
+    mp.innerHTML='<h4>'+m.t+'</h4><ul>'+m.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(m.go?'<a data-go="'+m.go+'">→ '+m.gt+'</a>':'');
+    var a=$('a[data-go]',mp);if(a)a.addEventListener('click',function(){jump(a.dataset.go)});
+  })});
+
+  /* Skill filter */
+  var P=[
+    {id:'case-redis',t:'Redis clustering migration',k:'redis azure sidekiq resque newrelic rails ruby'},
+    {id:'case-pg',t:'PostgreSQL advisory locks',k:'postgresql pgbouncer rails kubernetes azure'},
+    {id:'case-k8s',t:'Kubernetes security hardening',k:'aks kubernetes rbac azure ruby rails'},
+    {id:'case-cosmos',t:'Cosmos DB diagnosis',k:'cosmos azure'},
+    {id:'case-alerts',t:'Alert audit and cost control',k:'azmonitor newrelic azure'},
+    {id:'proj-airs',t:'AIRS design',k:'claude azure functions servicebus keyvault newrelic airs'},
+    {id:'case-mig',t:'Heroku → Azure migration',k:'azure aks kubernetes docker acr appservices azdevops bluegreen helm ghactions eventhubs kafka redis postgresql dns'},
+    {id:'proj-onboard',t:'Platform onboarding program',k:'aks helm postgresql pgbouncer redis newrelic azmonitor'},
+    {id:'proj-rails',t:'Ruby and Rails upgrade',k:'ruby rails'},
+    {id:'proj-gem',t:'kafka_event_hub gem',k:'kafka ruby rails'}
+  ];
+  var chips=$$('button.chip'),sout=$('#skillout');
+  function clearDim(){P.forEach(function(p){var e=document.getElementById(p.id);if(e)e.classList.remove('dim')})}
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    var on=c.getAttribute('aria-pressed')!=='true';
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false')});clearDim();
+    if(!on){sout.textContent='Select a skill above to see the projects that used it.';return;}
+    c.setAttribute('aria-pressed','true');
+    var k=c.dataset.k,hits=P.filter(function(p){return k&&p.k.split(' ').indexOf(k)>-1});
+    P.forEach(function(p){var e=document.getElementById(p.id);if(e&&hits.indexOf(p)<0)e.classList.add('dim')});
+    if(!hits.length){sout.innerHTML='<b>'+c.textContent+'</b>: part of my day-to-day platform work, without a featured case study on this page.';return;}
+    sout.innerHTML='<b>'+c.textContent+'</b> is used in '+hits.length+' project'+(hits.length>1?'s':'')+':<br>'+hits.map(function(p){return '<button class="pill" data-go="'+p.id+'">'+p.t+'</button>'}).join('');
+    $$('.pill',sout).forEach(function(pb){pb.addEventListener('click',function(){clearDim();jump(pb.dataset.go)})});
+  })});
+
+  /* Command palette */
+  var pal=document.createElement('div');pal.className='pal';pal.setAttribute('role','dialog');pal.setAttribute('aria-label','Command palette');
+  pal.innerHTML='<div class="palbox"><input id="palin" placeholder="Type a command or section…" autocomplete="off"><ul id="pallist"></ul><div class="palhint">↑↓ navigate · Enter run · Esc close</div></div>';
+  document.body.appendChild(pal);
+  var cmds=[
+    ['Go to: Case studies','section','#work'],['Go to: Heroku → Azure migration','section','#case-mig'],['Go to: System map','section','#map'],['Go to: AIRS','section','#airs'],['Go to: Skills','section','#skills'],['Go to: Experience','section','#experience'],['Go to: Contact','section','#contact'],
+    ['View: Recruiter · 30 sec','mode',function(){setView('recruiter')}],['View: Tech lead · deep dive','mode',function(){setView('tech')}],['View: Hiring manager','mode',function(){setView('manager')}],['View: Show everything','mode',function(){setView('all')}],
+    ['Toggle light / dark theme','theme',function(){$('#theme').click()}],
+    ['hire','email',function(){if(mailHref)location.href=mailHref}],['Open LinkedIn','link',function(){if(inHref)window.open(inHref,'_blank','noopener')}]
+  ];
+  var pin=$('#palin'),pl=$('#pallist'),sel=0,shown=cmds;
+  function drawPal(){pl.innerHTML=shown.map(function(c,i){return '<li role="option" data-i="'+i+'" aria-selected="'+(i===sel)+'">'+c[0]+'<small>'+c[1]+'</small></li>'}).join('')||'<li>No match</li>';}
+  function openPal(){pal.classList.add('open');pin.value='';shown=cmds;sel=0;drawPal();setTimeout(function(){pin.focus()},0);}
+  function closePal(){pal.classList.remove('open');}
+  function runCmd(i){var c=shown[i];if(!c)return;closePal();if(typeof c[2]==='string'){var el=$(c[2]);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth'});}else c[2]();}
+  pin.addEventListener('input',function(){var q=pin.value.toLowerCase();shown=cmds.filter(function(c){return c[0].toLowerCase().indexOf(q)>-1||c[1].indexOf(q)>-1});sel=0;drawPal();});
+  pl.addEventListener('click',function(e){var li=e.target.closest('li[data-i]');if(li)runCmd(+li.dataset.i)});
+  pal.addEventListener('click',function(e){if(e.target===pal)closePal()});
+  document.addEventListener('keydown',function(e){
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.classList.contains('open')?closePal():openPal();return;}
+    if(!pal.classList.contains('open'))return;
+    if(e.key==='Escape')closePal();
+    else if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,shown.length-1);drawPal();}
+    else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);drawPal();}
+    else if(e.key==='Enter'){e.preventDefault();runCmd(sel);}
+  });
+  $('#palbtn').addEventListener('click',openPal);
+})();
+</script>
+</body>
+</html>
